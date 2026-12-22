@@ -1,4 +1,4 @@
-
+[![my 2026 on gitsquashed](https://gitsquashed.com/api/badge?username=NiranjanKumar001)](https://gitsquashed.com/NiranjanKumar001)
 
  <img width="100%" loading="lazy" src="rainbow-superthin.webp" />
 
