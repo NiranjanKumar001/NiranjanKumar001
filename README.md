@@ -11,9 +11,8 @@
 
 <img width="100%" loading="lazy" src="rainbow-superthin.webp" />
 
-- 🚀 **Currently Building:** [MLazy](https://app.notion.com/p/MLazy-Automation-Tool-for-Social-Media-3c87894509c780ed81a7d9e037fe1ef9?source=copy_link) — a CLI · HTTP API · MCP platform for automating Google Flow through a shared browser session.
 
-- 👨‍💻 My Latest project [Website](https://profile-elegante.vercel.app/).
+- 👨‍💻 Building Something  [Website](https://ihatedesign.pro/).
 
 - 🌐 **Building Open-Source Projects**: Contributing to the open-source community with projects available on [GitHub](https://github.com/NiranjanKumar001) and encouraging collaboration.
 
